@@ -1,0 +1,120 @@
+{
+  "clauses": [
+    {
+      "excerpt": "points in $\\R^3$",
+      "id": "points",
+      "lean_fragment": "abbrev ToppPoint := Fin 3 → ℝ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "general-position points",
+      "id": "general",
+      "lean_fragment": "def toppGeneralPosition (P : Set ToppPoint) : Prop :=\n  ∀ S : Set ToppPoint, S ⊆ P → S.ncard = 4 →\n    AffineIndependent ℝ (fun p : S => (p : ToppPoint))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Given a set of $n$ points",
+      "id": "fixed",
+      "lean_fragment": "∀ P : Set ToppPoint, P.Finite → 4 ≤ P.ncard → toppGeneralPosition P →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for each tetrahedralization of the set",
+      "id": "tetrahedra",
+      "lean_fragment": "def toppFullMesh (P : Set ToppPoint) (T : Set (Set ToppPoint)) : Prop :=\n  (∀ S ∈ T, S ⊆ P ∧ S.ncard = 4) ∧\n  (∀ p ∈ P, ∃ S ∈ T, p ∈ S) ∧\n  (∀ x ∈ convexHull ℝ P, ∃ S ∈ T, x ∈ convexHull ℝ S) ∧\n  (∀ S ∈ T, ∀ U ∈ T, convexHull ℝ S ∩ convexHull ℝ U = convexHull ℝ (S ∩ U))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a $5$-vertex convex polyhedron",
+      "id": "convex",
+      "lean_fragment": "∃ A B : Set ToppPoint,\n    A ⊆ P ∧ B ⊆ P ∧ Disjoint A B ∧ A.ncard = 2 ∧ B.ncard = 3 ∧\n    (convexHull ℝ A ∩ convexHull ℝ B).Nonempty ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "between two\nof its tetrahedralizations",
+      "id": "replacement",
+      "lean_fragment": "toppOmissions (A ∪ B) A ⊆ T ∧\n    Disjoint T (toppOmissions (A ∪ B) B) ∧\n    U = (T \\ toppOmissions (A ∪ B) A) ∪ toppOmissions (A ∪ B) B",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a 2-to-3 or 3-to-2",
+      "id": "flip",
+      "lean_fragment": "(∀ i < m, toppTwoToThree P (F i) (F (i + 1)) ∨\n          toppTwoToThree P (F (i + 1)) (F i))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is the \\emph{flip graph} connected",
+      "id": "connected",
+      "lean_fragment": "(∃ T, toppFullMesh P T) ∧\n    ∀ T U, toppFullMesh P T → toppFullMesh P U →\n      ∃ (m : ℕ) (F : ℕ → Set (Set ToppPoint)),\n        F 0 = T ∧ F m = U ∧\n        (∀ i ≤ m, toppFullMesh P (F i)) ∧\n        (∀ i < m, toppTwoToThree P (F i) (F (i + 1)) ∨\n          toppTwoToThree P (F (i + 1)) (F i))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-97fe53f403bd5556c5f8daffcf7715dbf0483f99",
+  "reading": {
+    "en": {
+      "contribution": "This formulation records each geometric mesh by its maximal tetrahedra and makes the two possible decompositions of a convex triangular bipyramid explicit. It includes meshes that need not be regular.",
+      "credit": "The Open Problems Project attributes the question to Herbert Edelsbrunner, Franco P. Preparata and Douglas B. West in 1990 and to Barry Joe in 1991. Joseph O’Rourke and Erik Demaine maintained the entry.",
+      "motivation": "If one can connect arbitrary meshes using only local changes, an algorithm can explore the full range of tetrahedralizations while leaving each sample point in place.",
+      "statement": "For every finite set of at least four points in three-dimensional real space with no four coplanar, is the graph of its full geometric tetrahedralizations connected under flips that replace two tetrahedra by three or three by two within a convex triangular bipyramid?",
+      "title": "Connectivity of tetrahedralizations by flips in three dimensions"
+    },
+    "zh": {
+      "contribution": "命题用极大四面体表示几何剖分，明确给出凸三角双锥的两种剖分及替换规则，也覆盖非正则剖分。",
+      "credit": "The Open Problems Project 将问题追溯到 Herbert Edelsbrunner、Franco P. Preparata 和 Douglas B. West 在 1990 年以及 Barry Joe 在 1991 年的工作。Joseph O’Rourke 和 Erik Demaine 维护了该条目。",
+      "motivation": "如果任意两个网格都可用局部变换连接，算法就能在每个采样点都固定的情况下遍历所有四面体剖分。",
+      "statement": "三维实空间中给定至少四个点组成的有限点集，任意四点不共面。若只允许在凸三角双锥内把两个四面体替换为三个或作逆变换，使用全部给定点的几何四面体剖分所成的翻转图是否总连通？",
+      "title": "三维点集的四面体剖分翻转图是否连通"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-151310-C088-ConnectivityOfGeometricTetrahedralizationsByBistellarFlips",
+  "review_scope": {
+    "boundary_cases": "Four points give one mesh and the zero-move path. Fewer than four points cannot span a tetrahedron and are outside the three-dimensional question. Interior points are required to occur. A flip does not insert, remove, or relocate points. A configuration of five points with one strictly interior to the other four is excluded from a single flip by the required split into two and three.",
+    "correspondence": {
+      "conclusion": "There is at least one full mesh, and each pair can be linked by a finite sequence of full meshes, all on the original set, in either direction of the replacement.",
+      "correspondence": "Removing each apex in turn yields the two tetrahedra sharing the base. Removing each base vertex in turn yields three tetrahedra sharing the apex edge. The code replaces precisely these sets, keeping everything outside the bipyramid. Conversely a legal geometric flip on five vertices has that Radon split, as in Khoury, Lemma 2. The explicit nonempty condition is automatic by incremental triangulation of a full-dimensional configuration.",
+      "definitions": "Affine independence of every four vertices is precisely the no-four-coplanar condition. Each four-subset thus determines a nondegenerate tetrahedron. Pairwise equality of hull intersections with the hull of common vertices means that any overlap is exactly a shared face. Taking all faces recovers the simplicial complex. Coverage and the vertex condition give exactly the prescribed hull and vertex set.",
+      "hypotheses": "The five vertices are partitioned into apices A and base B. Their hulls intersect. Because a smaller dependence would contradict general position, the intersection belongs to the relative interiors of both the segment and the triangle. This is exactly the convex bipyramid geometry.",
+      "reviewer": "site-review-YA58w8AqbWyeRsDq07fsTwApZiXZnK6_GhZgtS62bGI",
+      "scope": "This point covers unrestricted geometric connectivity. Separate entries address the possible isolated mesh and four related results. Problem 27 has its own source entry.",
+      "source_statement": "The question asks whether any two full geometric tetrahedralizations of the same finite point set in general position can be connected by local bistellar flips preserving every vertex."
+    },
+    "dependencies": "Real affine independence, finite cardinality and convex hull in Mathlib. Khoury, Section 2, Lemma 2 identifies the exact circuit replacement. No connectivity theorem is used as a hypothesis.",
+    "domains": "Finite subsets of real coordinate three-space with at least four points and no four coplanar. A mesh is a set of four-element subsets of the input. Its proper faces are implicit.",
+    "nonvacuity": "The origin together with the three coordinate unit vectors gives a four-point input. In a triangular bipyramid with the segment between the apices meeting the interior of the equatorial triangle and no four coplanar, the two distinct meshes are linked by a flip.",
+    "preparer": "site-publication-97fe53f403bd5556c5f8daffcf7715dbf0483f99",
+    "reviewer": "site-review-YA58w8AqbWyeRsDq07fsTwApZiXZnK6_GhZgtS62bGI",
+    "source_sha256": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7",
+    "target_digest": "b806a79e4190832bb4d1c667d1c692b01c63738eb3dfdf3f9ac2ea776338ff46"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Herbert Edelsbrunner",
+      "Franco P. Preparata",
+      "Douglas B. West",
+      "Barry Joe"
+    ],
+    "locator": "Problem 28, Statement and Status/Conjectures",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project attributes the question to Herbert Edelsbrunner, Franco P. Preparata and Douglas B. West in 1990 and to Barry Joe in 1991. Joseph O’Rourke and Erik Demaine maintained the entry.",
+    "revision": "97fe53f403bd5556c5f8daffcf7715dbf0483f99",
+    "sha256": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7"
+  },
+  "source_digest": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7",
+  "sources": {
+    "README.md": {
+      "sha256": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.Independent\nimport Mathlib.Data.Set.Card\n\nabbrev ToppPoint := Fin 3 → ℝ\n\ndef toppGeneralPosition (P : Set ToppPoint) : Prop :=\n  ∀ S : Set ToppPoint, S ⊆ P → S.ncard = 4 →\n    AffineIndependent ℝ (fun p : S => (p : ToppPoint))\n\ndef toppFullMesh (P : Set ToppPoint) (T : Set (Set ToppPoint)) : Prop :=\n  (∀ S ∈ T, S ⊆ P ∧ S.ncard = 4) ∧\n  (∀ p ∈ P, ∃ S ∈ T, p ∈ S) ∧\n  (∀ x ∈ convexHull ℝ P, ∃ S ∈ T, x ∈ convexHull ℝ S) ∧\n  (∀ S ∈ T, ∀ U ∈ T, convexHull ℝ S ∩ convexHull ℝ U = convexHull ℝ (S ∩ U))\n\ndef toppOmissions (P A : Set ToppPoint) : Set (Set ToppPoint) :=\n  {S | ∃ a ∈ A, S = P \\ {a}}\n\ndef toppTwoToThree (P : Set ToppPoint) (T U : Set (Set ToppPoint)) : Prop :=\n  ∃ A B : Set ToppPoint,\n    A ⊆ P ∧ B ⊆ P ∧ Disjoint A B ∧ A.ncard = 2 ∧ B.ncard = 3 ∧\n    (convexHull ℝ A ∩ convexHull ℝ B).Nonempty ∧\n    toppOmissions (A ∪ B) A ⊆ T ∧\n    Disjoint T (toppOmissions (A ∪ B) B) ∧\n    U = (T \\ toppOmissions (A ∪ B) A) ∪ toppOmissions (A ∪ B) B\n\ndef wishpool_target_prop : Prop :=\n  ∀ P : Set ToppPoint, P.Finite → 4 ≤ P.ncard → toppGeneralPosition P →\n    (∃ T, toppFullMesh P T) ∧\n    ∀ T U, toppFullMesh P T → toppFullMesh P U →\n      ∃ (m : ℕ) (F : ℕ → Set (Set ToppPoint)),\n        F 0 = T ∧ F m = U ∧\n        (∀ i ≤ m, toppFullMesh P (F i)) ∧\n        (∀ i < m, toppTwoToThree P (F i) (F (i + 1)) ∨\n          toppTwoToThree P (F (i + 1)) (F i))\n",
+    "state": "preparing",
+    "target_digest": "b806a79e4190832bb4d1c667d1c692b01c63738eb3dfdf3f9ac2ea776338ff46"
+  },
+  "target_id": "proposition"
+}
