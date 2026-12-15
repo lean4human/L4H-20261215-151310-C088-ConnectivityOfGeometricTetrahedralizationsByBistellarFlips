@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-151310-C088-ConnectivityOfGeometricTetrahedralizationsByBistellarFlips",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b806a79e4190832bb4d1c667d1c692b01c63738eb3dfdf3f9ac2ea776338ff46",
+      "source": {
+        "revision": "97fe53f403bd5556c5f8daffcf7715dbf0483f99",
+        "path": "README.md",
+        "sha256": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7",
+        "authors": [
+          "Herbert Edelsbrunner",
+          "Franco P. Preparata",
+          "Douglas B. West",
+          "Barry Joe"
+        ],
+        "locator": "Problem 28, Statement and Status/Conjectures",
+        "prior_credit": "The Open Problems Project attributes the question to Herbert Edelsbrunner, Franco P. Preparata and Douglas B. West in 1990 and to Barry Joe in 1991. Joseph O’Rourke and Erik Demaine maintained the entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite set of at least four points in three-dimensional real space with no four coplanar, is the graph of its full geometric tetrahedralizations connected under flips that replace two tetrahedra by three or three by two within a convex triangular bipyramid?",
+          "title": "Connectivity of tetrahedralizations by flips in three dimensions",
+          "value": "This formulation records each geometric mesh by its maximal tetrahedra and makes the two possible decompositions of a convex triangular bipyramid explicit. It includes meshes that need not be regular."
+        },
+        "zh": {
+          "statement": "三维实空间中给定至少四个点组成的有限点集，任意四点不共面。若只允许在凸三角双锥内把两个四面体替换为三个或作逆变换，使用全部给定点的几何四面体剖分所成的翻转图是否总连通？",
+          "title": "三维点集的四面体剖分翻转图是否连通",
+          "value": "命题用极大四面体表示几何剖分，明确给出凸三角双锥的两种剖分及替换规则，也覆盖非正则剖分。"
+        }
+      }
+    }
+  }
 }
