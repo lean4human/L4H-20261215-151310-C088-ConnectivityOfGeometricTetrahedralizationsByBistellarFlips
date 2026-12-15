@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "points",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "general",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "fixed",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "tetrahedra",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "convex",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "replacement",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "flip",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four affinely independent points have just one full mesh. The empty path joins this mesh to itself.",
+      "clause": "connected",
+      "conclusion": "At each transition two tetrahedra sharing their base are exchanged with three sharing the apex edge, or conversely. The adjacent mesh otherwise agrees and the path reaches the second mesh.",
+      "definitions": "Real triples model the ambient affine space. Maximal tetrahedra determine the full complex by adjoining their faces.",
+      "dependencies": "Affine independence and convex hull express the geometry. General position and a two-by-three Radon split identify the triangular bipyramid.",
+      "hypotheses": "Affine independence of every four-subset gives the no-four-coplanar assumption. Meshes cover the convex hull, use every input vertex and meet face to face.",
+      "nonvacuity": "The origin and the three coordinate unit vectors form one admissible four-point input. The explicit existence clause excludes empty graphs in the stated domain.",
+      "quantifiers": "The input is any finite set of at least four points. The path claim quantifies over both full tetrahedralizations and every intermediate index.",
+      "scope_and_credit": "TOPP Problem 28 attributes the open question to Edelsbrunner, Preparata and West and to Joe. Khoury treats only four through eight points.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e923758caff031f6f157f125b97f01ffa1e696afb48b141051aee5b51dd609c3",
+  "repository": "lean4human/L4H-20261215-151310-C088-ConnectivityOfGeometricTetrahedralizationsByBistellarFlips",
+  "reviewer_operation": "site-review-YA58w8AqbWyeRsDq07fsTwApZiXZnK6_GhZgtS62bGI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The main question ranges over finite general-position point sets in real three-space and all pairs of their full geometric meshes. The target constructs precisely the adjacency relation by a legal swap of the two decompositions of the bipyramid. Khoury's finite range supplies context and the dimension-three general question remains separate.",
+  "source_digest": "eba15041a186ed28fd71a01c3570593d0ee0c62745c8894de1a0024540bbaeb7",
+  "target_id": "proposition"
+}
